@@ -28,11 +28,15 @@ dp = Dispatcher(bot, storage=storage)
 class CommandStart:
     def __init__(self, *args, **kwargs):
         pass
+
     def __call__(self, message):
         return True
-        class Command:
+
+
+class Command:
     def __init__(self, *args, **kwargs):
         pass
+
     def __call__(self, message):
         return True
 
