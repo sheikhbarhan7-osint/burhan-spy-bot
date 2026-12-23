@@ -19,7 +19,7 @@ from aiogram.dispatcher import FSMContext
 import logging
 
 load_dotenv()
-API_TOKEN = "8934190630:AAF7KxI7j7iw1LaMfsUJiBfsPty6bk-bnEc"
+API_TOKEN = "8934190630:AAG6XdU4tiLXWrkriz2NsNfBOFyqy3XR8dU"
 
 bot = Bot(token=API_TOKEN)
 storage = MemoryStorage()
